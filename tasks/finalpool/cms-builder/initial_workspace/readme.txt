@@ -1,1 +1,1 @@
-Initial workspace for blog-engine
+Initial workspace for cms-builder
